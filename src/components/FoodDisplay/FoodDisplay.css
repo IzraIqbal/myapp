@@ -1,0 +1,16 @@
+.food_display {
+  margin-top: 30px;
+}
+.food_display h2 {
+  text-align: center;
+  color: #c9702c;
+  font-size: 30px;
+  font-weight: bold;
+}
+.food-display-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  margin-top: 30px;
+  gap: 30px;
+  row-gap: 50px;
+}

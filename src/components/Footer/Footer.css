@@ -1,0 +1,99 @@
+.footer {
+  position: relative;
+  height: 350px;
+  background-color: #c9702c;
+  overflow: hidden;
+  margin-top: 40px;
+}
+
+.scooter-animation {
+  position: absolute;
+  bottom: 10px;
+  left: -100px;
+  animation: moveScooter 6s linear infinite;
+}
+
+.scooter-animation img {
+  width: 200px;
+  height: auto;
+}
+
+/* Animation keyframes */
+@keyframes moveScooter {
+  0% {
+    left: 100%;
+  }
+  100% {
+    left: -100px;
+  }
+}
+.footer-logo {
+  width: 200px;
+  height: auto;
+}
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+  color: #f9f9f9;
+  text-align: center;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.footer-1 {
+  align-items: center;
+  text-align: center;
+  margin-top: 30px;
+}
+.footer-info h5 {
+  padding-bottom: 10px;
+  font-size: 20px;
+  text-align: center;
+  color: #f9f9f9;
+  font-weight: bold;
+}
+.footer-info p {
+  padding-bottom: 2px;
+}
+/* ✅ Media Query for Tablets (768px and below) */
+@media screen and (max-width: 768px) {
+  .footer {
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  .footer-info {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .footer-logo {
+    width: 150px;
+    margin: 0 auto;
+  }
+
+  .scooter-animation img {
+    width: 120px;
+  }
+}
+
+/* ✅ Media Query for Small Devices (480px and below) */
+@media screen and (max-width: 480px) {
+  .footer-info h5 {
+    font-size: 16px;
+  }
+
+  .footer-info p {
+    font-size: 14px;
+  }
+
+  .footer-logo {
+    width: 120px;
+  }
+
+  .scooter-animation img {
+    width: 100px;
+  }
+}
